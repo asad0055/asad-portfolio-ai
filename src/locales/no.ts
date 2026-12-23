@@ -54,6 +54,12 @@ export default {
       },
     ],
   },
+  facts: {
+    experience: { value: '7+', label: 'års erfaring' },
+    farms: { value: '100+', label: 'oppdrettsanlegg i ett system' },
+    fullStack: { value: 'Fullstack', label: 'AI-assistent: frontend, API og Redis' },
+    ai: { value: 'Daglig', label: 'AI-assistert utvikling' },
+  },
   projects: {
     label: 'Utvalgte arbeider',
     heading: 'Utvalgte prosjekter',

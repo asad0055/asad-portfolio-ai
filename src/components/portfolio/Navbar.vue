@@ -118,7 +118,7 @@ const scrollToTop = () => {
             <!-- Desktop navigation -->
             <div
             class="absolute left-1/2 hidden -translate-x-1/2
-                    items-center gap-10 lg:flex"
+                    items-center gap-2 lg:flex xl:gap-10"
             >
             <button
                 v-for="item in navItems"

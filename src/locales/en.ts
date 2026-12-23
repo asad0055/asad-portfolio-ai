@@ -24,6 +24,12 @@ export default {
     label: 'Career',
     heading: 'Professional Experience',
   },
+  facts: {
+    experience: { value: '7+', label: 'years of experience' },
+    farms: { value: '100+', label: 'fish farms in one system' },
+    fullStack: { value: 'Full-stack', label: 'AI assistant: frontend, API and Redis' },
+    ai: { value: 'Daily', label: 'AI-assisted development' },
+  },
   projects: {
     label: 'Featured Work',
     heading: 'Featured Projects',
