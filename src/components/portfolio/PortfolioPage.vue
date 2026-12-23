@@ -258,8 +258,8 @@ const translatedCertifications = computed(() => {
               </div>
             </div>
 
-            <!-- Project Image: 40% -->
-            <div class="min-w-0 lg:col-span-2">
+            <!-- Project Image: 40% (only the first two projects have a screenshot) -->
+            <div v-if="index < 2" class="min-w-0 lg:col-span-2">
               <a
                 :href="index === 0
                   ? '/projects/fish-farm-portfolio.png'

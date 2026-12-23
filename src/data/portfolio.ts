@@ -77,6 +77,7 @@ export const portfolio: Portfolio = {
         'Developed multi-tab dashboard functionality that allows users to organize widgets across multiple configurable tabs.',
         'Improved dashboard performance through optimized data loading, lazy/infinite loading, fewer unnecessary API requests and more efficient auto-save behavior.',
         'Review pull requests and test across different scenarios to identify issues and edge cases before release.',
+        'Use AI coding tools daily: code generated with Claude Code, pull requests tested with GitHub Copilot and manual checks before release.',
       ],
     },
     {
@@ -133,6 +134,25 @@ export const portfolio: Portfolio = {
         'Angular',
         'Responsive UI',
         'Frontend Development',
+      ],
+    },
+    {
+      name: 'AI Career Assistant',
+      location: 'Norway',
+      duration: 'Personal project',
+      description:
+        'Built the AI assistant on this website, which answers questions about my professional background.',
+      highlights: [
+        'Answers from a documented profile and is instructed not to invent information.',
+        'Connects a Vue.js chat interface to the OpenAI API through a Vercel serverless function.',
+        'Limits how many questions a visitor can send.',
+      ],
+      technologies: [
+        'Vue.js',
+        'TypeScript',
+        'OpenAI API',
+        'Vercel',
+        'Upstash Redis',
       ],
     },
   ],

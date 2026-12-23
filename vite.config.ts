@@ -7,4 +7,10 @@ export default defineConfig({
     vue(),
     tailwindcss(),
   ],
+  // Local development only: send chat requests to the server from `npm run server`
+  server: {
+    proxy: {
+      '/api': 'http://localhost:3001',
+    },
+  },
 })

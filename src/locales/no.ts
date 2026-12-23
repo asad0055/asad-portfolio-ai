@@ -36,6 +36,7 @@ export default {
           'Utviklet dashbord med flere faner, slik at brukere kan organisere widgeter på tvers av konfigurerbare faner.',
           'Forbedret ytelsen til dashbord gjennom optimalisert datalasting, lazy loading, uendelig rulling, færre unødvendige API-kall og mer effektiv automatisk lagring.',
           'Gjennomgår pull requests og tester ulike scenarier for å identifisere feil og spesialtilfeller før lansering.',
+          'Bruker AI-verktøy for koding daglig: kode generert med Claude Code, pull requests testet med GitHub Copilot og manuelle kontroller før lansering.',
         ],
       },
       {
@@ -80,6 +81,17 @@ export default {
           'Utviklet og forbedret sosiale interaksjoner, inkludert likerklikk, kommentarer og svar på kommentarer i flere nivåer.',
           'Jobbet i en stor eksisterende applikasjon og utvidet funksjonaliteten samtidig som kompatibiliteten med eksisterende funksjoner ble ivaretatt.',
           'Samarbeidet med backend-utviklere om integrasjon av frontend-funksjonalitet og levering av nye funksjoner.',
+        ],
+      },
+      {
+        location: 'Norge',
+        duration: 'Personlig prosjekt',
+        description:
+          'Utviklet AI-assistenten på dette nettstedet, som svarer på spørsmål om min faglige bakgrunn.',
+        highlights: [
+          'Svarer ut fra en dokumentert profil og er instruert til ikke å finne på informasjon.',
+          'Kobler et chattegrensesnitt i Vue.js til OpenAI API gjennom en serverløs funksjon på Vercel.',
+          'Begrenser hvor mange spørsmål en besøkende kan sende.',
         ],
       },
     ],

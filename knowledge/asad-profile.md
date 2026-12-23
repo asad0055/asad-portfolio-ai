@@ -282,6 +282,13 @@ functionality.
 He tests different scenarios and looks for potential problems and edge cases
 before changes are merged.
 
+### AI-Assisted Development
+
+Asad uses AI coding tools daily in his production work at Fyr.
+
+The team uses Claude Code to generate code. Asad creates pull requests, tests
+them with GitHub Copilot and checks changes manually before release.
+
 ### Backend Collaboration
 
 Although Asad's primary expertise is frontend development, he contributes to
@@ -401,6 +408,19 @@ account.
 
 He also collaborated with backend developers when integrating frontend
 features.
+
+---
+
+## AI Career Assistant
+
+Role: Personal project
+
+Asad built the AI assistant on his portfolio website.
+
+It uses Vue.js, TypeScript, the OpenAI API and a Vercel serverless function.
+
+It answers from a documented profile, is instructed not to invent information,
+and limits how many questions a visitor can send.
 
 ---
 
@@ -580,6 +600,7 @@ Asad's current areas of interest for future roles are:
 
 - Senior Frontend Developer
 - Senior Full-Stack Developer
+- Software engineering roles focused on AI-assisted development
 
 Asad is particularly interested in strengthening his backend
 development skills, including learning .NET more deeply
